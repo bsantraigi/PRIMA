@@ -70,7 +70,7 @@ Wants=network-online.target
 [Service]
 Type=oneshot
 ExecStart=${script_path}
-Environment=PATH=${HOME}/.cargo/bin:${HOME}/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PATH=${CARGO_HOME:-${HOME}/.cargo}/bin:${HOME}/.local/bin:/usr/local/bin:/usr/bin:/bin
 EOF
 }
 
